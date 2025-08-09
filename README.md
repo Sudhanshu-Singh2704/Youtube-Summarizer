@@ -29,5 +29,5 @@ An interactive Streamlit app that analyzes YouTube videos by extracting their tr
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Sudhanshu_singh2704/Youtube-Summarizer.git
+cd Youtube-Summarizer
